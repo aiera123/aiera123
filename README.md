@@ -19,6 +19,8 @@
 ![C#](https://img.shields.io/badge/C%23-purple)
 ![.NET](https://img.shields.io/badge/.NET-purple)
 ![Next js](https://img.shields.io/badge/Next-js-green)
+![Azure](https://img.shields.io/badge/Azure-yellow)
+![Canva](https://img.shields.io/badge/Canva-pink)
 
 ---
 
