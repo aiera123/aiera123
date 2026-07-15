@@ -16,7 +16,7 @@
 ![CSS](https://img.shields.io/badge/CSS3-blue)
 ![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
 ![React](https://img.shields.io/badge/React-blue)
-![C#](https://img.shields.io/badge/C%23-purple)
+![Firebase](https://img.shields.io/badge/Firebase%23-purple)
 ![.NET](https://img.shields.io/badge/.NET-purple)
 ![Next js](https://img.shields.io/badge/Next-js-green)
 ![Azure](https://img.shields.io/badge/Azure-yellow)
