@@ -1,8 +1,6 @@
 # Hi, I'm Anuradha 👋
 
 - 👩 She/her
-- 🎓 Final-semester BCA student
-- 💻 Aspiring Software Developer
 - 🌱 Currently exploring React, Next.js, Python, and Data Science.
 - 🛠️ Hands-on experience with JavaScript, PHP, MySQL, and frontend development.
 - 📫 Reach me at: **aiera2876@gmail.com**
